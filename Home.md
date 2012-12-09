@@ -1,1 +1,1 @@
-Welcome to the cats wiki!
+Welcome to the CATS wiki! Not much on here yet.
