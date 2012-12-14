@@ -1,4 +1,4 @@
 Welcome to the CATS wiki! Not much on here yet besides these following two screenshots demonstrating the theming capabilities:
 
-[[/artifacts/themem.jpg]]
+[[/artifacts/themes.jpg]]
 
