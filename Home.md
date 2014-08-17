@@ -1,4 +1,4 @@
-Welcome to the CATS wiki! Not much on here yet besides these following screenshot demonstrating the theming capabilities of CATS:
+Welcome to the CATS wiki! Not much on here yet besides these following screenshot showing the interface of CATS:
 
-[[/artifacts/themes.jpg]]
+[[/artifacts/cats_screenshot.png]]
 
