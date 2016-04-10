@@ -11,3 +11,11 @@ To open CATS with the same project as last time you opened it, you can use the -
 ```shell
 nwjs cats-x.y.z.nw --restore
 ```
+
+If you are developing some new features for CATS, the debug option can be of interest to you:
+
+```shell
+nwjs cats-x.y.z.nw --debug
+```
+
+
